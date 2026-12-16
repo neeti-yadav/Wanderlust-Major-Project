@@ -1,14 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WanderLust</title>
-</head>
-<body>
+    <% layout("/layouts/boilerplate") %>
     <h3>Create a New Listing</h3>
     <form action="/listings" method="POST">
-        <input name="listing[title]" placeholder="enter title" type="text">
+
+        <div>
+
+        <label for="title" class="form-label">Title</label>
+        <input name="listing[title]" 
+        placeholder="enter title" 
+        type="text"
+         class="form-control">
+
+        </div>
+
+        
         <br>
         <br>
         <textarea name="listing[description]" placeholder="enter description"></textarea>
@@ -28,5 +32,3 @@
         <br>
         <button>Add</button>
     </form>
-</body>
-</html>
