@@ -107,6 +107,8 @@ body{
 .add-btn{
     background-color: #fe424d !important;
     border: none !important;
+    position: relative;
+    top: -15px;
 }
 
 /* Edit page */
@@ -114,6 +116,7 @@ body{
 .edit-btn{
     background-color: #fe424d !important;
     border: none !important;
+    
 }
 
 
@@ -125,5 +128,13 @@ body{
 
 .btns{
     display: flex;
-    
+    position: relative;
+    top: -15px;
+
+}
+
+.show-card{
+    padding-left: 0;
+    padding-right: 0;
+
 }
