@@ -1,11 +1,15 @@
     <% layout("/layouts/boilerplate") %>
+
+    <div class="row">
+    <div class="col-8 offset-2">
+        <br><br>
     <h3>Create a New Listing</h3>
     <form action="/listings" method="POST">
 
         <div class="mb-3">
         <label for="title" class="form-label">Title</label>
         <input name="listing[title]" 
-        placeholder="enter title" 
+        placeholder=" Add a catchy title" 
         type="text"
          class="form-control">
         </div>
@@ -28,34 +32,42 @@
         class="form-control">
         </div>
 
-
-        <div class="mb-3">
+        <div class="row">
+            
+        <div class="mb-3 col-md-4">
             <label for="price" class="form-label">Price</label>
             <input name="listing[price]"
-             placeholder="enter price" 
+             placeholder="1200" 
             type="number"
             class="form-control">
         </div>
 
 
-        <div class="mb-3">
+        <div class="mb-3 col-md-8">
             <label for="country" class="form-label">Country</label>
         <input name="listing[country]"
-         placeholder="enter country" 
+         placeholder="India" 
         type="text"
         class="form-control">
         </div>
+
+        </div>
+
+
         
 
 
     <div class="mb-3">
         <label for="location" class="form-label">Location</label>
         <input name="listing[location]" 
-        placeholder="enter location" 
+        placeholder="Indore, India" 
         type="text"
         class="form-control">
     </div>
 
-    <br>
-    <button class="btn btn-dark">Add</button>
+    </div>
+    </div>
+    <br/><br>
+    <button class="btn btn-dark add-btn">Add</button>
+    <br/><br>
     </form>
