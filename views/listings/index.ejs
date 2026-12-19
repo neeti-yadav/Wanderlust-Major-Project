@@ -20,7 +20,7 @@
   <div class="card-body">
     <p class="card-text">
         <b><%= listing.title %><br></b>
-        &#8377 <%= listing.price.toLocaleString("en-IN") %> /Night
+        &#8377; <%= listing.price ? listing.price.toLocaleString("en-IN") : "Price not available" %> /Night
     </p>
   </div>
 </div>
